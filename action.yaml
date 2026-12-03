@@ -79,7 +79,7 @@ runs:
       # yamllint disable-line rule:line-length
       if: github.event_name == 'pull_request' && inputs.full_scan != 'true'
       # yamllint disable-line rule:line-length
-      uses: lfreleng-actions/repository-metadata-action@f4417bda9e73aa169709682d07d6083453275c58 # v0.5.5
+      uses: lfreleng-actions/repository-metadata-action@86d18dcd5df51e60696015616d78bb30eff2abad # v0.6.0
       with:
         github_token: ${{ github.token }}
         github_summary: 'false'
